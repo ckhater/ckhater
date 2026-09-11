@@ -64,8 +64,27 @@
 ### <span style="color:#FC6D49;">🔴</span> GITHUB OVERVIEW
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ckhater&show_icons=true&bg_color=FFFFFF&title_color=FC6D49&text_color=7A1F00&icon_color=FF4760&border_color=FF4760&border_radius=12&rank_icon=github&include_all_commits=true&hide=stars" height="165" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=ckhater&background=FFFFFF&border=FF4760&stroke=FF4760&ring=FF4D00&fire=FC6D49&currStreakNum=CC1F00&sideNums=CC1F00&currStreakLabel=FF4760&sideLabels=FF4760&dates=7A1F00&border_radius=12" height="165" alt="GitHub Streak" />
+<a href="https://komarev.com/ghpvc/?username=ckhater">
+  <img
+    src="https://komarev.com/ghpvc/?username=ckhater&label=Profile%20Views&color=FC6D49&style=for-the-badge"
+    alt="Chaimae Khater's profile views"
+  />
+</a>
+  <br></br>
+  <a href="https://github.com/ckhater">
+    <img
+      height="180em"
+      src="https://github-readme-stats-eight-theta.vercel.app/api?username=ckhater&cache_seconds=7200&layout=compact&bg_color=FFFFFF&title_color=FC6D49&text_color=7A1F00&icon_color=FF4760&border_color=FF4760&border_radius=12&show_icons=true&hide=stars"
+      alt="Chaimae Khater's GitHub Stats"
+    />
+  </a>
+
+  <img
+    src="https://streak-stats.demolab.com/?user=ckhater&background=FFFFFF&border=FF4760&stroke=FF4760&ring=FF4760&fire=FC6D49&currStreakNum=CC1F00&sideNums=CC1F00&currStreakLabel=FF4760&sideLabels=FF4760&dates=7A1F00&border_radius=12&hide_border=false"
+    alt="Chaimae Khater's GitHub Streak"
+    height="180em"
+  />
+
 </div>
 
 <div align="center">
