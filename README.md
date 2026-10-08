@@ -13,7 +13,9 @@
   <a href="https://ckhater.github.io/chaimae-khater/">
     <img src="https://img.shields.io/badge/Portfolio-FF4760?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
+  <a href="https://github.com/ckhater/">
   <img src="https://img.shields.io/badge/Profile-CC1F00?style=for-the-badge&logo=github&logoColor=white&label=GitHub&labelColor=CC1F00&color=CC1F00" alt="GitHub" />
+  </a>
 </div>
 
 <br/>
