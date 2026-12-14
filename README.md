@@ -66,13 +66,13 @@
 ### <span style="color:#FC6D49;">🔴</span> GITHUB OVERVIEW
 
 <div align="center">
-<a href="https://komarev.com/ghpvc/?username=ckhater">
+<!-- <a href="https://komarev.com/ghpvc/?username=ckhater">
   <img
     src="https://komarev.com/ghpvc/?username=ckhater&label=Profile%20Views&color=FC6D49&style=for-the-badge"
     alt="Chaimae Khater's profile views"
   />
-</a>
-  <br></br>
+</a> -->
+  <!-- <br></br> -->
   <a href="https://github.com/ckhater">
     <img
       height="180em"
